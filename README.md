@@ -2,6 +2,17 @@
 
 devix scriptlerinin **ESX, qbx_core ve qb-core** üzerinde aynı kodla çalışmasını sağlayan uyumluluk katmanı.
 
+## İndir
+
+- Sayfa: https://github.com/fivemlab/devix-bridge
+- Zip: https://github.com/fivemlab/devix-bridge/archive/refs/heads/main.zip
+
+Zip'i açınca klasör adı `devix-bridge-main` olur. Adını `devix-bridge` yapıp `resources` içine koy.
+
+```bash
+git clone https://github.com/fivemlab/devix-bridge.git
+```
+
 ## Kurulum
 1. `devix-bridge` klasörünü `resources` içine koy.
 2. `server.cfg` içinde, framework'ten ve envanterden **sonra**, devix scriptlerinden **önce** başlat:
